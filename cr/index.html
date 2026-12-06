@@ -12,22 +12,22 @@
     </script>
 
     <meta name="description"
-    content="Trân trọng kính mời quý khách đến tham dự lễ thành hôn của Gia Bảo & Thảo Ly vào ngày 20.12.2026" />
-<meta property="og:type" content="website" />
-<meta property="og:title" content="Thiệp cưới Gia Bảo & Thảo Ly" />
-<meta property="og:description"
-    content="Trân trọng kính mời quý khách đến tham dự lễ thành hôn của Gia Bảo & Thảo Ly vào ngày 20.12.2026" />
-<meta property="og:image" content="https://love-wedding.github.io/giabao-thaoly/images/cd_cr.jpg" />
-<meta property="og:image:secure_url" content="https://love-wedding.github.io/giabao-thaoly/images/cd_cr.jpg" />
-<meta property="og:image:type" content="image/jpeg" />
-<meta property="og:image:alt" content="Thiệp cưới Gia Bảo & Thảo Ly" />
+        content="Trân trọng kính mời quý khách đến tham dự lễ thành hôn của Gia Bảo & Thảo Ly vào ngày 20.12.2026" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Thiệp cưới Gia Bảo & Thảo Ly" />
+    <meta property="og:description"
+        content="Trân trọng kính mời quý khách đến tham dự lễ thành hôn của Gia Bảo & Thảo Ly vào ngày 20.12.2026" />
+    <meta property="og:image" content="https://love-wedding.github.io/giabao-thaoly/images/cd_cr.jpg" />
+    <meta property="og:image:secure_url" content="https://love-wedding.github.io/giabao-thaoly/images/cd_cr.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:alt" content="Thiệp cưới Gia Bảo & Thảo Ly" />
 
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Thiệp cưới Gia Bảo & Thảo Ly" />
-<meta name="twitter:description"
-    content="Trân trọng kính mời quý khách đến tham dự lễ thành hôn của Gia Bảo & Thảo Ly vào ngày 20.12.2026" />
-<meta name="twitter:image" content="https://love-wedding.github.io/giabao-thaoly/images/cd_cr.jpg" />
-     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Thiệp cưới Gia Bảo & Thảo Ly" />
+    <meta name="twitter:description"
+        content="Trân trọng kính mời quý khách đến tham dự lễ thành hôn của Gia Bảo & Thảo Ly vào ngày 20.12.2026" />
+    <meta name="twitter:image" content="https://love-wedding.github.io/giabao-thaoly/images/cd_cr.jpg" />
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 
 
     <style type="text/css">
@@ -15272,7 +15272,8 @@
                     </div>
                     <div id="w-2c843rl6" class="com-text-block p-absolute is-animation">
                         <div class="text-block">
-                            <h6 class="text-block-css full-width">NHÀ TRAI<br>Ông Tẩn Văn Thắng<br>Bà Tẩn Thị Nè<br></h6>
+                            <h6 class="text-block-css full-width">NHÀ TRAI<br>Ông Tẩn Văn Thắng<br>Bà Tẩn Thị Nè<br>
+                            </h6>
                         </div>
                     </div>
                     <div id="w-rxkzakzk" class="com-image-block p-absolute is-animation">
@@ -15313,7 +15314,7 @@
                         <div class="text-block">
                             <h6 class="text-block-css full-width">NHÀ GÁI<br>Ông Lùng Văn Ngò<br>Bà Long Thị Chủng
                             </h6>
-                            
+
                         </div>
                     </div>
                     <div id="w-0dn3w4m1" class="com-text-block p-absolute is-animation">
@@ -16114,6 +16115,64 @@
                         </div>
                     </div>
                 </div>
+                <style>
+                    #guest-invitation {
+                        position: absolute;
+                        top: 600px;
+                        left: 0;
+                        width: 420px;
+                        text-align: center;
+                        z-index: 20;
+                        color: #8293A5;
+                    }
+
+                    #guest-invitation .guest-label {
+                        font-family: 'ebgaramond-regular.ttf', serif;
+                        font-size: 16px;
+                        margin-bottom: 3px;
+                    }
+
+                    #guest-invitation .guest-name {
+                        font-family: 'MTD-Great-Vibes.otf', cursive;
+                        font-size: 30px;
+                        line-height: 1.0;
+                    }
+
+                    #guest-invitation .guest-line {
+                        width: 140px;
+                        border-bottom: 1px solid #B8C0C8;
+                        margin: 0px auto 0;
+                    }
+                </style>
+                <div id="guest-invitation">
+                    <div class="guest-label">Trân trọng kính mời</div>
+                    <div class="guest-name" id="guestName">Quý khách</div>
+                    <div class="guest-line"></div>
+                </div>
+
+
+                <script>
+                    document.addEventListener('DOMContentLoaded', function () {
+
+                        // Lấy tham số guest từ URL
+                        const params = new URLSearchParams(window.location.search);
+                        const guest = params.get('guest');
+
+                        // Tìm vị trí hiển thị tên khách mời
+                        const guestElement = document.getElementById('guestName');
+
+                        if (!guestElement) return;
+
+                        // Hiển thị tên khách hoặc mặc định Quý khách
+                        if (guest && guest.trim() !== '') {
+                            guestElement.textContent = guest.trim();
+                        } else {
+                            guestElement.textContent = 'Quý khách';
+                        }
+
+                    });
+                </script>
+
                 <div id="w-4o6stdoh" class="com-text-block p-absolute">
                     <div class="full-width full-height">
                         <div class="text-block">
@@ -16223,166 +16282,166 @@
 
 
 
-<script>
-/* ====== CHẶN FETCH ====== */
-(function () {
-  const _fetch = window.fetch;
-  window.fetch = function (...args) {
-    const url = args[0]?.toString() || "";
-    if (url.includes("create_form_data")) {
-      console.log("🚫 Block fetch:", url);
-      return Promise.resolve(new Response(null, { status: 204 }));
-    }
-    return _fetch.apply(this, args);
-  };
-})();
+    <script>
+        /* ====== CHẶN FETCH ====== */
+        (function () {
+            const _fetch = window.fetch;
+            window.fetch = function (...args) {
+                const url = args[0]?.toString() || "";
+                if (url.includes("create_form_data")) {
+                    console.log("🚫 Block fetch:", url);
+                    return Promise.resolve(new Response(null, { status: 204 }));
+                }
+                return _fetch.apply(this, args);
+            };
+        })();
 
-/* ====== CHẶN XHR ====== */
-(function () {
-  const open = XMLHttpRequest.prototype.open;
-  XMLHttpRequest.prototype.open = function (method, url) {
-    if (url && url.includes("create_form_data")) {
-      console.log("🚫 Block XHR:", url);
-      this.abort();
-      return;
-    }
-    return open.apply(this, arguments);
-  };
-})();
+        /* ====== CHẶN XHR ====== */
+        (function () {
+            const open = XMLHttpRequest.prototype.open;
+            XMLHttpRequest.prototype.open = function (method, url) {
+                if (url && url.includes("create_form_data")) {
+                    console.log("🚫 Block XHR:", url);
+                    this.abort();
+                    return;
+                }
+                return open.apply(this, arguments);
+            };
+        })();
 
-/* ====== CHẶN sendBeacon ====== */
-(function () {
-  const beacon = navigator.sendBeacon;
-  navigator.sendBeacon = function (url, data) {
-    if (url && url.includes("create_form_data")) {
-      console.log("🚫 Block sendBeacon:", url);
-      return false;
-    }
-    return beacon.apply(this, arguments);
-  };
-})();
-</script>
+        /* ====== CHẶN sendBeacon ====== */
+        (function () {
+            const beacon = navigator.sendBeacon;
+            navigator.sendBeacon = function (url, data) {
+                if (url && url.includes("create_form_data")) {
+                    console.log("🚫 Block sendBeacon:", url);
+                    return false;
+                }
+                return beacon.apply(this, arguments);
+            };
+        })();
+    </script>
 
-<script>
-(function () {
-  window.alert = function () {
-    console.log("🚫 Webcake alert blocked");
-  };
+    <script>
+        (function () {
+            window.alert = function () {
+                console.log("🚫 Webcake alert blocked");
+            };
 
-  window.confirm = function () {
-    console.log("🚫 Webcake confirm blocked");
-    return true; // luôn OK để khỏi vỡ flow
-  };
+            window.confirm = function () {
+                console.log("🚫 Webcake confirm blocked");
+                return true; // luôn OK để khỏi vỡ flow
+            };
 
-  window.prompt = function () {
-    console.log("🚫 Webcake prompt blocked");
-    return null;
-  };
-})();
-</script>
+            window.prompt = function () {
+                console.log("🚫 Webcake prompt blocked");
+                return null;
+            };
+        })();
+    </script>
 
 
-<script>
-/* ======================================================
-    CHẶN SUBMIT CỦA WEBCAKE
-====================================================== */
-document.addEventListener("submit", function (e) {
-    if (e.target && e.target.id === "9ppmw9gy") return;
-    e.preventDefault();
-    e.stopImmediatePropagation();
-}, true);
-
-document.addEventListener("DOMContentLoaded", function () {
-
-    const form = document.getElementById("9ppmw9gy");
-    const btn  = document.getElementById("w-gwfybvg1");
-
-    const scriptURL = "https://script.google.com/macros/s/AKfycbyGcq1vzUDfCZ_QeZQ1c0OIa2Wa4jOI__Juw6MebRNQKtITxkbl9iretQnCvdVl9Rw/exec";
-
-    /* ======================================================
-        CLICK NÚT WEBCAKE → TỰ TRIGGER SUBMIT
-    ====================================================== */
-    document.addEventListener("click", function (e) {
-        if (e.target.closest("#w-gwfybvg1")) {
+    <script>
+        /* ======================================================
+            CHẶN SUBMIT CỦA WEBCAKE
+        ====================================================== */
+        document.addEventListener("submit", function (e) {
+            if (e.target && e.target.id === "9ppmw9gy") return;
             e.preventDefault();
             e.stopImmediatePropagation();
+        }, true);
 
-            form.dispatchEvent(
-                new Event("submit", { bubbles: true, cancelable: true })
-            );
-        }
-    }, true);
+        document.addEventListener("DOMContentLoaded", function () {
 
-    /* ======================================================
-        SUBMIT → GOOGLE SHEET
-    ====================================================== */
-    form.addEventListener("submit", function (e) {
-        e.preventDefault();
+            const form = document.getElementById("9ppmw9gy");
+            const btn = document.getElementById("w-gwfybvg1");
 
-        const data = {
-            relation: document.getElementById("wi-lgs3c5vv")?.value || "",
-            message: document.getElementById("wi-95o7z0z6")?.value || "",
-            attend: document.querySelector("select[name='Bancothamdukhong']")?.value || "",
-            full_name: document.getElementById("wi-qjbp8h2i")?.value || ""
-        };
+            const scriptURL = "https://script.google.com/macros/s/AKfycbyGcq1vzUDfCZ_QeZQ1c0OIa2Wa4jOI__Juw6MebRNQKtITxkbl9iretQnCvdVl9Rw/exec";
 
-        /* ===== VALIDATE NHẸ ===== */
-        if (!data.full_name || !data.attend) {
-            Swal.fire({
-                icon: "warning",
-                title: "Thiếu thông tin",
-                text: "Vui lòng nhập tên và xác nhận tham dự ❤️",
-                confirmButtonText: "OK"
+            /* ======================================================
+                CLICK NÚT WEBCAKE → TỰ TRIGGER SUBMIT
+            ====================================================== */
+            document.addEventListener("click", function (e) {
+                if (e.target.closest("#w-gwfybvg1")) {
+                    e.preventDefault();
+                    e.stopImmediatePropagation();
+
+                    form.dispatchEvent(
+                        new Event("submit", { bubbles: true, cancelable: true })
+                    );
+                }
+            }, true);
+
+            /* ======================================================
+                SUBMIT → GOOGLE SHEET
+            ====================================================== */
+            form.addEventListener("submit", function (e) {
+                e.preventDefault();
+
+                const data = {
+                    relation: document.getElementById("wi-lgs3c5vv")?.value || "",
+                    message: document.getElementById("wi-95o7z0z6")?.value || "",
+                    attend: document.querySelector("select[name='Bancothamdukhong']")?.value || "",
+                    full_name: document.getElementById("wi-qjbp8h2i")?.value || ""
+                };
+
+                /* ===== VALIDATE NHẸ ===== */
+                if (!data.full_name || !data.attend) {
+                    Swal.fire({
+                        icon: "warning",
+                        title: "Thiếu thông tin",
+                        text: "Vui lòng nhập tên và xác nhận tham dự ❤️",
+                        confirmButtonText: "OK"
+                    });
+                    return;
+                }
+
+                /* ===== LOADING ===== */
+                Swal.fire({
+                    title: "Đang gửi lời chúc...",
+                    text: "Vui lòng đợi trong giây lát 💌",
+                    allowOutsideClick: false,
+                    didOpen: () => {
+                        Swal.showLoading();
+                    }
+                });
+
+                btn.style.pointerEvents = "none"; // khóa nút
+                btn.style.opacity = "0.6";
+
+                const formData = new FormData();
+                Object.keys(data).forEach(k => formData.append(k, data[k]));
+
+                fetch(scriptURL, {
+                    method: "POST",
+                    body: formData
+                })
+                    .then(r => r.json())
+                    .then(res => {
+                        Swal.fire({
+                            icon: "success",
+                            title: "Gửi thành công 🎉",
+                            text: "Cảm ơn bạn đã gửi lời chúc đến Dâu Rể 💕",
+                            confirmButtonText: "Đóng"
+                        });
+                    })
+                    .catch(err => {
+                        console.error(err);
+                        Swal.fire({
+                            icon: "error",
+                            title: "Gửi thất bại 😢",
+                            text: "Có lỗi xảy ra, vui lòng thử lại sau!",
+                            confirmButtonText: "OK"
+                        });
+                    })
+                    .finally(() => {
+                        btn.style.pointerEvents = "";
+                        btn.style.opacity = "";
+                    });
             });
-            return;
-        }
 
-        /* ===== LOADING ===== */
-        Swal.fire({
-            title: "Đang gửi lời chúc...",
-            text: "Vui lòng đợi trong giây lát 💌",
-            allowOutsideClick: false,
-            didOpen: () => {
-                Swal.showLoading();
-            }
         });
-
-        btn.style.pointerEvents = "none"; // khóa nút
-        btn.style.opacity = "0.6";
-
-        const formData = new FormData();
-        Object.keys(data).forEach(k => formData.append(k, data[k]));
-
-        fetch(scriptURL, {
-            method: "POST",
-            body: formData
-        })
-        .then(r => r.json())
-        .then(res => {
-            Swal.fire({
-                icon: "success",
-                title: "Gửi thành công 🎉",
-                text: "Cảm ơn bạn đã gửi lời chúc đến Dâu Rể 💕",
-                confirmButtonText: "Đóng"
-            });
-        })
-        .catch(err => {
-            console.error(err);
-            Swal.fire({
-                icon: "error",
-                title: "Gửi thất bại 😢",
-                text: "Có lỗi xảy ra, vui lòng thử lại sau!",
-                confirmButtonText: "OK"
-            });
-        })
-        .finally(() => {
-            btn.style.pointerEvents = "";
-            btn.style.opacity = "";
-        });
-    });
-
-});
-</script>
+    </script>
 
 
 
@@ -16390,7 +16449,7 @@ document.addEventListener("DOMContentLoaded", function () {
     <script type="text/javascript" src="./js/2d260d55-0d9f-47dd-ad21-262cba2e7782.js"></script>
 
 
-<!-- 
+    <!-- 
     <script disable-devtool-auto url="https://www.wedinviteonline.asia/info"
         src='https://cdn.jsdelivr.net/npm/disable-devtool@latest/disable-devtool.min.js'></script> -->
 
@@ -16398,7 +16457,7 @@ document.addEventListener("DOMContentLoaded", function () {
         src="/page_view.gif?pid=f2d72567-9970-49aa-a93a-341c8a13c33e" />
 
 
-<!-- 
+    <!-- 
     <script>
         ; (function () {
             const params = new URLSearchParams(window.location.search)
@@ -16481,55 +16540,55 @@ document.addEventListener("DOMContentLoaded", function () {
     </script> -->
 
 
-    
-<script>
-function changeMultipleBlock(data) {
-  const textStyleKeys = [
-    "color", "fontSize", "fontWeight", "fontFamily",
-    "lineHeight", "letterSpacing", "textAlign",
-    "textTransform", "textDecoration"
-  ];
 
-  Object.entries(data).forEach(([id, cfg]) => {
-    const wrapper = document.getElementById(id);
-    if (!wrapper) return;
+    <script>
+        function changeMultipleBlock(data) {
+            const textStyleKeys = [
+                "color", "fontSize", "fontWeight", "fontFamily",
+                "lineHeight", "letterSpacing", "textAlign",
+                "textTransform", "textDecoration"
+            ];
 
-    // ===== TEXT =====
-    const textEl =
-      wrapper.querySelector("h1,h2,h3,h4,h5,h6,p,span") ||
-      (wrapper.matches("h1,h2,h3,h4,h5,h6,p,span") ? wrapper : null);
+            Object.entries(data).forEach(([id, cfg]) => {
+                const wrapper = document.getElementById(id);
+                if (!wrapper) return;
 
-    if (textEl && cfg.text) {
-      textEl.textContent = cfg.text;
-    }
+                // ===== TEXT =====
+                const textEl =
+                    wrapper.querySelector("h1,h2,h3,h4,h5,h6,p,span") ||
+                    (wrapper.matches("h1,h2,h3,h4,h5,h6,p,span") ? wrapper : null);
 
-    // ===== IMAGE =====
-    const imgBg = wrapper.querySelector(".image-background, img") ||
-      (wrapper.matches(".image-background, img") ? wrapper : null);
+                if (textEl && cfg.text) {
+                    textEl.textContent = cfg.text;
+                }
 
-    if (imgBg && cfg.image) {
-      if (imgBg.tagName === "IMG") imgBg.src = cfg.image;
-      else imgBg.style.backgroundImage = `url("${cfg.image}")`;
-    }
+                // ===== IMAGE =====
+                const imgBg = wrapper.querySelector(".image-background, img") ||
+                    (wrapper.matches(".image-background, img") ? wrapper : null);
 
-    // ===== STYLE =====
-    if (cfg.style) {
-      Object.entries(cfg.style).forEach(([key, value]) => {
-        if (textEl && textStyleKeys.includes(key)) {
-          textEl.style[key] = value;
-        } else {
-          wrapper.style[key] = value;
+                if (imgBg && cfg.image) {
+                    if (imgBg.tagName === "IMG") imgBg.src = cfg.image;
+                    else imgBg.style.backgroundImage = `url("${cfg.image}")`;
+                }
+
+                // ===== STYLE =====
+                if (cfg.style) {
+                    Object.entries(cfg.style).forEach(([key, value]) => {
+                        if (textEl && textStyleKeys.includes(key)) {
+                            textEl.style[key] = value;
+                        } else {
+                            wrapper.style[key] = value;
+                        }
+                    });
+                }
+            });
         }
-      });
-    }
-  });
-}
 
-fetch("data.json?t=" + Date.now())
-  .then(r => r.json())
-  .then(data => changeMultipleBlock(data))
-  .catch(err => console.error(err));
-</script>
+        fetch("data.json?t=" + Date.now())
+            .then(r => r.json())
+            .then(data => changeMultipleBlock(data))
+            .catch(err => console.error(err));
+    </script>
 </body>
 
 </html>

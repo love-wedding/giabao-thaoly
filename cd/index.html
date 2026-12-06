@@ -16114,6 +16114,63 @@
                         </div>
                     </div>
                 </div>
+                <style>
+                    #guest-invitation {
+                        position: absolute;
+                        top: 600px;
+                        left: 0;
+                        width: 420px;
+                        text-align: center;
+                        z-index: 20;
+                        color: #8293A5;
+                    }
+
+                    #guest-invitation .guest-label {
+                        font-family: 'ebgaramond-regular.ttf', serif;
+                        font-size: 16px;
+                        margin-bottom: 3px;
+                    }
+
+                    #guest-invitation .guest-name {
+                        font-family: 'MTD-Great-Vibes.otf', cursive;
+                        font-size: 30px;
+                        line-height: 1.0;
+                    }
+
+                    #guest-invitation .guest-line {
+                        width: 140px;
+                        border-bottom: 1px solid #B8C0C8;
+                        margin: 0px auto 0;
+                    }
+                </style>
+                <div id="guest-invitation">
+                    <div class="guest-label">Trân trọng kính mời</div>
+                    <div class="guest-name" id="guestName">Quý khách</div>
+                    <div class="guest-line"></div>
+                </div>
+
+
+                <script>
+                    document.addEventListener('DOMContentLoaded', function () {
+
+                        // Lấy tham số guest từ URL
+                        const params = new URLSearchParams(window.location.search);
+                        const guest = params.get('guest');
+
+                        // Tìm vị trí hiển thị tên khách mời
+                        const guestElement = document.getElementById('guestName');
+
+                        if (!guestElement) return;
+
+                        // Hiển thị tên khách hoặc mặc định Quý khách
+                        if (guest && guest.trim() !== '') {
+                            guestElement.textContent = guest.trim();
+                        } else {
+                            guestElement.textContent = 'Quý khách';
+                        }
+
+                    });
+                </script>
                 <div id="w-4o6stdoh" class="com-text-block p-absolute">
                     <div class="full-width full-height">
                         <div class="text-block">
